@@ -1,0 +1,29 @@
+# Sebastian Garcia
+
+> Security researcher and teacher. Network security, malware, machine learning and free software.
+
+I study how attackers behave, build free software to stop them, and teach security.
+
+Assistant professor at the Czech Technical University in Prague and founder of the [Stratosphere Laboratory](https://www.stratosphereips.org/).
+
+Also known as eldraco and Sebastián García. In the lists, each line has the title, where and with whom, links, and its topics between backquotes. Newest first.
+
+## Pages
+
+- [About](https://eldraco.github.io/about/index.md): Hackspaces, open knowledge, and what I believe
+- [Research](https://eldraco.github.io/research/index.md): Papers, code, datasets and talks since 2001 (125 entries)
+- [Teaching](https://eldraco.github.io/teaching/index.md): Courses and trainings since 2001 (45 entries)
+- [Students](https://eldraco.github.io/students/index.md): PhD, master and bachelor theses since 2009 (36 entries)
+- [Awards](https://eldraco.github.io/awards/index.md): Awards and prizes (7 entries)
+- [Blog](https://eldraco.github.io/blog/index.md): Ideas
+- [Software](https://eldraco.github.io/software/index.md): Free software since 2007 (91 entries)
+- [Datasets](https://eldraco.github.io/datasets/index.md): Network traffic, malware and attacks since 2011 (27 entries)
+- [Presentations](https://eldraco.github.io/presentations/index.md): Talks, demos, keynotes and panels since 2001 (106 entries)
+
+## Profiles
+
+- [GitHub](https://github.com/eldraco)
+- [Scholar](https://scholar.google.com/citations?user=WsnP6xUAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0001-6238-9910)
+- [Stratosphere](https://www.stratosphereips.org/)
+

@@ -1,1 +1,5 @@
+# Everyone is welcome, AI agents too. Start at https://eldraco.github.io/llms.txt
 User-agent: *
+Allow: /
+
+Sitemap: https://eldraco.github.io/sitemap.xml
