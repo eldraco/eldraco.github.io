@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ site.Title }} · Security researcher, Stratosphere Laboratory{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:type" content="website">
@@ -12,7 +12,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16'/%3E%3Cpath d='M3 4l4 4-4 4' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cpath d='M8 12h5' stroke='%23ff4326' stroke-width='2'/%3E%3C/svg%3E">
 <script>try{if(localStorage.theme==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 <link rel="stylesheet" href="{{ "css/site.css" | relURL }}?v=3">
-{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">{{ end }}
+{{ with .OutputFormats.Get "md" }}<link rel="alternate" type="text/markdown" href="{{ .Permalink }}">
+{{ end }}{{ if .IsHome }}{{ partial "person.html" . }}
+{{ end }}{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">{{ end }}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

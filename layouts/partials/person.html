@@ -1,0 +1,12 @@
+{{- /* Who this is, for search engines and AI agents (schema.org) */ -}}
+{{- $same := slice "https://slides.com/eldraco" -}}
+{{- range site.Params.contact }}{{ if ne .name "Stratosphere" }}{{ $same = $same | append .url }}{{ end }}{{ end -}}
+{{- $person := dict
+  "@type" "Person" "@id" (printf "%s#me" site.BaseURL) "name" "Sebastian Garcia"
+  "alternateName" (slice "Sebastián García" "eldraco") "url" site.BaseURL
+  "description" site.Params.description "jobTitle" "Assistant professor"
+  "worksFor" (dict "@type" "CollegeOrUniversity" "name" "Czech Technical University in Prague" "url" "https://www.cvut.cz/en")
+  "affiliation" (dict "@type" "ResearchOrganization" "name" "Stratosphere Laboratory" "url" "https://www.stratosphereips.org/")
+  "knowsAbout" (slice "Network security" "Malware" "Machine learning" "Free software")
+  "sameAs" $same -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ProfilePage" "url" site.BaseURL "mainEntity" $person | jsonify | safeJS }}</script>

@@ -4,6 +4,20 @@ title = "Sebastian Garcia"
 disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
 
+# For AI agents: /llms.txt (what is here) and every page also as Markdown (/research/index.md).
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+[outputFormats.md]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+[outputs]
+  home = ["html", "rss", "llms"]
+  section = ["html", "rss", "md"]
+  page = ["html", "md"]
+
 [params]
   description = "Security researcher and teacher. Network security, malware, machine learning and free software."
   # Set this once the site has a public repo, and every page gets a "source" link:

@@ -1,0 +1,5 @@
+# Everyone is welcome, AI agents too. Start at {{ "llms.txt" | absURL }}
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

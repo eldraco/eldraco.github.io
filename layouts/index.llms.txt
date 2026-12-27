@@ -1,0 +1,16 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+{{ strings.TrimSpace .RawContent }}
+
+Also known as eldraco and Sebastián García. In the lists, each line has the title, where and with whom, links, and its topics between backquotes. Newest first.
+
+## Pages
+
+{{ range site.Menus.main }}{{ with .Page }}- [{{ .Title }}]({{ with .OutputFormats.Get "md" }}{{ .Permalink }}{{ end }}): {{ .Params.summary }}{{ with findRE `(?m)^- ` .RawContent }} ({{ len . }} entries){{ end }}
+{{ end }}{{ end }}
+## Profiles
+
+{{ range site.Params.contact }}- [{{ .name }}]({{ .url }})
+{{ end }}
