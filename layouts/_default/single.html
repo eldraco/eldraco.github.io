@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article>
+  <h1>{{ if ne .Section "blog" }}<i>~/</i>{{ .Title | lower }}{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ if eq .Section "blog" }}<p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ if .Draft }}, draft{{ end }}</p>{{ end }}
+  {{ .Content }}
+  {{ if and site.Params.source .File }}<p><a href="{{ site.Params.source }}{{ .File.Path }}">Source of this page</a></p>{{ end }}
+</article>
+{{ end }}

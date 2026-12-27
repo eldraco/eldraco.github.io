@@ -1,0 +1,9 @@
+{{ define "main" }}
+<ul class="dirs">{{ range site.Menus.main }}
+  <li><a href="{{ .URL }}" data-name="{{ .Name }}"><b><i>~/</i>{{ .Name }}</b><span>{{ .Page.Params.summary }}</span></a></li>{{ end }}
+</ul>
+<form class="shell" hidden>
+  <output aria-live="polite"></output>
+  <label>$ <input id="cmd" aria-label="Command line" placeholder="type a name, or help" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+</form>
+{{ end }}

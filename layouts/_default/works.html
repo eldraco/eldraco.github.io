@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="wide">
+  <h1><i>~/</i>{{ .Title | lower }}</h1>
+  <div class="works">{{ .Content }}</div>
+</article>
+<script src="{{ "js/topics.js" | relURL }}" defer></script>
+{{ end }}

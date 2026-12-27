@@ -1,0 +1,10 @@
+{{- $page := . -}}
+<header class="side">
+  {{ if .IsHome }}<h1 class="name">Sebastian Garcia</h1>
+  <div class="who">{{ .Content }}</div>
+  {{ else }}<p class="name"><a href="{{ "/" | relURL }}">Sebastian Garcia</a></p>
+  <nav aria-label="Main">{{ range site.Menus.main }}
+    <a href="{{ .URL }}"{{ if hasPrefix $page.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
+  </nav>{{ end }}
+  <p class="contact">{{ range site.Params.contact }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}{{ with site.Params.email }}<button class="mail" type="button" data-m="{{ printf "%s|%s" (delimit .user ".") (delimit .host ".") | base64Encode }}" hidden>Email</button><noscript><span>Email: {{ delimit .user " dot " }}, at {{ delimit .host " dot " }}</span></noscript>{{ end }}<button class="theme" type="button" hidden></button></p>
+</header>
